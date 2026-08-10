@@ -120,6 +120,7 @@ const Navbar = () => {
   // page that works from anywhere — previously all three collapsed to "/",
   // which left links named "Tips" and "Testimonials" pointing at the homepage.
   const navigationLinks = [
+    { href: "/best-man-speech-generator", label: "Speech Generator" },
     { href: "/#how-it-works", label: "How it works" },
     { href: "/tips", label: "Tips" },
     { href: "/#testimonials", label: "Testimonials" },

@@ -20,6 +20,11 @@ export const contentDates: Record<string, ContentDates> = {
   '/bachelor-party-speech': { published: '2025-07-25', updated: '2026-07-27' },
   '/tips': { published: '2025-06-23', updated: '2026-07-27' },
   '/twogrooms': { published: '2025-06-23', updated: '2026-07-27' },
+  '/best-man-speech-for-brother': { published: '2026-07-31', updated: '2026-07-31' },
+  '/best-man-speech-for-best-friend': { published: '2026-08-10', updated: '2026-08-10' },
+  '/best-man-speech-for-cousin': { published: '2026-08-10', updated: '2026-08-10' },
+  '/funny-best-man-speech': { published: '2026-08-10', updated: '2026-08-10' },
+  '/short-best-man-speech': { published: '2026-08-10', updated: '2026-08-10' },
 }
 
 const FORMATTER = new Intl.DateTimeFormat('en-US', {

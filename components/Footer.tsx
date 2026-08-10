@@ -26,8 +26,38 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link href="/best-man-speech-generator" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-300">
+                  Best Man Speech Generator
+                </Link>
+              </li>
+              <li>
                 <Link href="/how-to-write-a-speech" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-300">
                   How to Write a Speech
+                </Link>
+              </li>
+              <li>
+                <Link href="/best-man-speech-for-brother" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-300">
+                  Speech for Your Brother
+                </Link>
+              </li>
+              <li>
+                <Link href="/best-man-speech-for-best-friend" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-300">
+                  Speech for Your Best Friend
+                </Link>
+              </li>
+              <li>
+                <Link href="/best-man-speech-for-cousin" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-300">
+                  Speech for Your Cousin
+                </Link>
+              </li>
+              <li>
+                <Link href="/funny-best-man-speech" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-300">
+                  Funny Best Man Speech
+                </Link>
+              </li>
+              <li>
+                <Link href="/short-best-man-speech" className="text-sm text-muted-foreground hover:text-primary transition-colors duration-300">
+                  Short Best Man Speech
                 </Link>
               </li>
               <li>

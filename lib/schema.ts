@@ -62,7 +62,10 @@ export function softwareApplicationSchema() {
     '@type': 'WebApplication',
     '@id': `${SITE_URL}/#webapp`,
     name: 'Best Man Speech Generator',
-    url: `${SITE_URL}/creator`,
+    // Points at the generator landing page, not /creator. One entity, one
+    // canonical URL — every page that emits this node must agree, so change
+    // it here rather than per-page.
+    url: `${SITE_URL}/best-man-speech-generator`,
     description:
       'Answer 7 quick questions and get a personalized best man speech in under 5 minutes. Free, no signup required.',
     applicationCategory: 'UtilitiesApplication',

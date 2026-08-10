@@ -449,6 +449,75 @@ export default function HowToWriteABestManSpeechPage(): JSX.Element {
 
           <FaqSection items={howToFaqs} title="Best Man Speech FAQs" />
 
+          {/* Keep reading — this page is the hub, so it links out to every spoke. */}
+          <section className="mb-16">
+            <div className="bg-card border border-border/60 rounded-2xl px-6 py-8">
+              <h2 className="font-display text-2xl font-medium text-foreground mb-4">Guides for your situation</h2>
+              <ul className="list-disc list-inside space-y-2 text-muted-foreground">
+                <li>
+                  Short on time? Our free{' '}
+                  <Link href="/best-man-speech-generator" className="text-primary hover:underline">
+                    best man speech generator
+                  </Link>{' '}
+                  turns seven answers into a full draft in under a minute.
+                </li>
+                <li>
+                  Speaking for your brother? See{' '}
+                  <Link href="/best-man-speech-for-brother" className="text-primary hover:underline">
+                    how to write a best man speech for your brother
+                  </Link>{' '}
+                  — the material and the boundaries are both different.
+                </li>
+                <li>
+                  Speaking for your{' '}
+                  <Link href="/best-man-speech-for-best-friend" className="text-primary hover:underline">
+                    best friend
+                  </Link>{' '}
+                  or your{' '}
+                  <Link href="/best-man-speech-for-cousin" className="text-primary hover:underline">
+                    cousin
+                  </Link>
+                  ? Each relationship changes what you can say and what you have to find out.
+                </li>
+                <li>
+                  Going for laughs? See{' '}
+                  <Link href="/funny-best-man-speech" className="text-primary hover:underline">
+                    how to write a funny best man speech
+                  </Link>{' '}
+                  — where the laughs come from and how far a roast can go.
+                </li>
+                <li>
+                  Been asked to keep it brief? Our guide to the{' '}
+                  <Link href="/short-best-man-speech" className="text-primary hover:underline">
+                    short best man speech
+                  </Link>{' '}
+                  has word counts by length and a cut list.
+                </li>
+                <li>
+                  Also giving the bachelor party toast? The{' '}
+                  <Link href="/bachelor-party-speech" className="text-primary hover:underline">
+                    bachelor party speech guide
+                  </Link>{' '}
+                  covers the shorter, looser version.
+                </li>
+                <li>
+                  Two grooms? Read our{' '}
+                  <Link href="/twogrooms" className="text-primary hover:underline">
+                    guide to speeches at two-groom weddings
+                  </Link>
+                  .
+                </li>
+                <li>
+                  Want the checklist rather than the full process? Try our{' '}
+                  <Link href="/tips" className="text-primary hover:underline">
+                    best man speech tips
+                  </Link>
+                  .
+                </li>
+              </ul>
+            </div>
+          </section>
+
           {/* CTA Section */}
           <section className="text-center">
             <Card className="bg-primary text-primary-foreground border-primary stage-ring">

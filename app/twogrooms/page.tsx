@@ -144,6 +144,13 @@ const BestManSpeechTipsTwoGrooms = () => {
               </Link>
               .
             </li>
+            <li>
+              Speaking for your brother? Our{' '}
+              <Link href="/best-man-speech-for-brother" className="text-primary hover:underline">
+                best man speech for a brother guide
+              </Link>{' '}
+              covers the sibling angle at any wedding.
+            </li>
           </ul>
         </div>
       </div>

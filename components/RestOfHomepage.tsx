@@ -1,5 +1,6 @@
 "use client";
 import React, { useRef, useEffect } from 'react';
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { Smile, Zap, Target, MessageCircle, CheckCircle, X  } from 'lucide-react';
 import { Button } from "@/components/ui/button";
@@ -147,7 +148,17 @@ const RestOfHomepage = () => {
       <section id="how-it-works" ref={howItWorksRef} className="py-24">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionEyebrow>The Playbill</SectionEyebrow>
-          <h2 className="font-display text-3xl sm:text-4xl font-medium text-foreground text-center mb-16">How It Works</h2>
+          <h2 className="font-display text-3xl sm:text-4xl font-medium text-foreground text-center mb-4">How It Works</h2>
+          {/* Keyword-anchored link to the generator landing page. The homepage
+              carries the most authority on this site, so this is the strongest
+              internal signal available for that head term. */}
+          <p className="text-center text-muted-foreground mb-16">
+            Three steps, about five minutes. See the full{' '}
+            <Link href="/best-man-speech-generator" className="text-primary hover:underline">
+              best man speech generator
+            </Link>{' '}
+            — what it asks, what it returns, and an example of the output.
+          </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             {howItWorks.map((step, index) => (
               <motion.div

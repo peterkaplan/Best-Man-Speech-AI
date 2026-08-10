@@ -174,6 +174,42 @@ const BestManSpeechTips = () => {
               covers the shorter, looser toast.
             </li>
             <li>
+              Rather not start from a blank page? Our free{' '}
+              <Link href="/best-man-speech-generator" className="text-primary hover:underline">
+                best man speech generator
+              </Link>{' '}
+              writes a first draft from seven answers.
+            </li>
+            <li>
+              Is the groom your brother? Our{' '}
+              <Link href="/best-man-speech-for-brother" className="text-primary hover:underline">
+                guide to the best man speech for a brother
+              </Link>{' '}
+              covers what only a sibling can say.
+            </li>
+            <li>
+              Your{' '}
+              <Link href="/best-man-speech-for-best-friend" className="text-primary hover:underline">
+                best friend
+              </Link>{' '}
+              or your{' '}
+              <Link href="/best-man-speech-for-cousin" className="text-primary hover:underline">
+                cousin
+              </Link>
+              ? Each has its own guide and worked example.
+            </li>
+            <li>
+              Want it{' '}
+              <Link href="/funny-best-man-speech" className="text-primary hover:underline">
+                funnier
+              </Link>{' '}
+              or{' '}
+              <Link href="/short-best-man-speech" className="text-primary hover:underline">
+                shorter
+              </Link>
+              ? Both have a dedicated guide.
+            </li>
+            <li>
               Two grooms? See our{' '}
               <Link href="/twogrooms" className="text-primary hover:underline">
                 tips for speeches at two-groom weddings

@@ -5,24 +5,31 @@ import { ScrollProvider } from '@/components/form/ScrollContext';
 import JsonLd from '@/components/JsonLd';
 import { softwareApplicationSchema, breadcrumbSchema } from '@/lib/schema';
 
+/**
+ * Deliberately NOT targeting "best man speech generator" — that head term now
+ * belongs to /best-man-speech-generator, which can carry real content. This
+ * page is the app itself; two pages competing for one query splits the signal
+ * and neither wins. Kept indexable so it can still pick up navigational and
+ * "start"-intent queries.
+ */
 export const metadata: Metadata = {
-  title: 'Best Man Speech Generator — Write Yours Free',
+  title: 'Write Your Speech',
   description:
-    'Answer 7 quick questions and get a personalized best man speech in under 5 minutes. Free, no signup required.',
+    'Answer 7 quick questions about the groom and get your personalized speech in under 5 minutes. Free, no signup required.',
   alternates: {
     canonical: 'https://www.bestmanspeechai.com/creator',
   },
   openGraph: {
     type: 'website',
-    title: 'Best Man Speech Generator — Write Yours Free',
+    title: 'Write Your Speech — Best Man Speech AI',
     description:
-      'Answer 7 quick questions and get a personalized best man speech in under 5 minutes. Free, no signup required.',
+      'Answer 7 quick questions about the groom and get your personalized speech in under 5 minutes. Free, no signup required.',
     url: 'https://www.bestmanspeechai.com/creator',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Best Man Speech Generator — Write Yours Free',
-    description: 'Answer 7 quick questions and get a personalized best man speech in under 5 minutes.',
+    title: 'Write Your Speech — Best Man Speech AI',
+    description: 'Answer 7 quick questions about the groom and get your speech in under 5 minutes.',
   },
 };
 
@@ -33,13 +40,13 @@ const Creator = () => {
       <JsonLd
         data={breadcrumbSchema([
           { name: 'Home', path: '/' },
-          { name: 'Best Man Speech Generator', path: '/creator' },
+          { name: 'Write Your Speech', path: '/creator' },
         ])}
       />
       <div className='pt-24 pb-6 px-4 sm:px-6 lg:px-8'>
         <div className='max-w-7xl mx-auto text-center'>
           <h1 className='font-display text-3xl sm:text-4xl font-bold tracking-tight'>
-            Best Man Speech Generator
+            Write Your Best Man Speech
           </h1>
           <p className='mt-3 text-muted-foreground max-w-2xl mx-auto'>
             Answer a few quick questions and get a personalized speech in minutes — free, no signup required.

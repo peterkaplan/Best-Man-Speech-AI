@@ -254,7 +254,11 @@ export default function BachelorPartySpeechPage(): JSX.Element {
                   Think of the bachelor party speech as the <strong>warm-up act</strong> for your official best man speech at the wedding.
                 </p>
                 <p className="text-muted-foreground mb-8 text-center">
-                  It&apos;s your chance to share the funnier, more casual stories that might not fit into the formal setting of the wedding reception.
+                  It&apos;s your chance to share the funnier, more casual stories that might not fit into the formal setting of the wedding reception. If the groom is your brother, our{' '}
+                  <Link href="/best-man-speech-for-brother" className="text-primary hover:underline">
+                    guide to the best man speech for a brother
+                  </Link>{' '}
+                  covers what changes once your parents are in the room.
                 </p>
                 <div className="bg-card rounded-lg p-6 mb-8 border border-primary/30">
                   <p className="text-lg text-foreground text-center">
