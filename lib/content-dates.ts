@@ -17,7 +17,7 @@ export type ContentDates = {
 
 export const contentDates: Record<string, ContentDates> = {
   '/how-to-write-a-speech': { published: '2025-07-25', updated: '2026-07-27' },
-  '/bachelor-party-speech': { published: '2025-07-25', updated: '2026-07-27' },
+  '/bachelor-party-speech': { published: '2025-07-25', updated: '2026-08-11' },
   '/tips': { published: '2025-06-23', updated: '2026-07-27' },
   '/twogrooms': { published: '2025-06-23', updated: '2026-07-27' },
   '/best-man-speech-for-brother': { published: '2026-07-31', updated: '2026-07-31' },

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Bachelor Party Speech Guide: Funny Tips & Examples',
-    description: 'Nailing the bachelor party speech is easy with our tips, examples, and AI-powered speech writing tool.',
+    description: 'Tips, a four-step plan and a full worked example for the ninety-second toast — plus what changes for the wedding speech.',
   },
   alternates: {
     canonical: 'https://www.bestmanspeechai.com/bachelor-party-speech',
@@ -153,11 +153,18 @@ export default function BachelorPartySpeechPage(): JSX.Element {
             </div>
           </div>
 
+          {/* CTA names the wedding speech explicitly. The generator only writes
+              the wedding best man speech, and this page used to imply it wrote
+              bachelor party toasts too — visitors who clicked landed on a form
+              asking how the groom had changed since meeting his partner. */}
           <Link href="/creator#start">
             <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full">
-              Use Our Speech Writer Tool
+              Write the Wedding Speech Free
             </Button>
           </Link>
+          <p className="text-sm text-muted-foreground mt-3">
+            You almost certainly have that one to write too. This guide stays free either way.
+          </p>
         </div>
 
         {/* Main Content */}
@@ -260,15 +267,20 @@ export default function BachelorPartySpeechPage(): JSX.Element {
                   </Link>{' '}
                   covers what changes once your parents are in the room.
                 </p>
+                {/* States the tool's actual scope. Writing the bachelor party
+                    toast is a ninety-second job the guide above already covers;
+                    the wedding speech is the one worth handing to the tool. */}
                 <div className="bg-card rounded-lg p-6 mb-8 border border-primary/30">
                   <p className="text-lg text-foreground text-center">
-                    Our tool can help you with <strong>both</strong>! Generate a hilarious roast for the bachelor party, then create a more heartfelt, polished speech for the big day.
+                    Our generator writes the <strong>wedding</strong> speech — the 500-to-750-word one with
+                    the structure, the turn toward the couple and the toast. The bachelor party toast is
+                    ninety seconds and the guide above is genuinely all you need for it.
                   </p>
                 </div>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Link href="/creator#start">
                     <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full">
-                      Create Your Bachelor Party Speech
+                      Write the Wedding Speech Free
                     </Button>
                   </Link>
                   <Link href="/how-to-write-a-speech">
@@ -330,14 +342,70 @@ export default function BachelorPartySpeechPage(): JSX.Element {
 
           <FaqSection items={bachelorFaqs} title="Bachelor Party Speech FAQs" />
 
+          {/* Keep reading — this page was the only guide with no outbound links,
+              so readers who finished it had nowhere to go but the back button. */}
+          <section className="mb-16">
+            <div className="bg-card border border-border/60 rounded-2xl px-6 py-8">
+              <h2 className="font-display text-2xl font-medium text-foreground mb-4">Keep reading</h2>
+              <ul className="list-disc list-inside space-y-2 text-muted-foreground">
+                <li>
+                  The material that is too much for the wedding belongs here — and the material that
+                  works at both is worth getting right. See{' '}
+                  <Link href="/funny-best-man-speech" className="text-primary hover:underline">
+                    how to write a funny best man speech
+                  </Link>
+                  .
+                </li>
+                <li>
+                  The wedding speech is the longer, harder one. Our{' '}
+                  <Link href="/how-to-write-a-speech" className="text-primary hover:underline">
+                    complete guide to writing a best man speech
+                  </Link>{' '}
+                  covers structure, openings and delivery.
+                </li>
+                <li>
+                  Want to keep the wedding speech tight? The{' '}
+                  <Link href="/short-best-man-speech" className="text-primary hover:underline">
+                    short best man speech
+                  </Link>{' '}
+                  guide has word counts and a cut list.
+                </li>
+                <li>
+                  Speaking for a{' '}
+                  <Link href="/best-man-speech-for-brother" className="text-primary hover:underline">
+                    brother
+                  </Link>
+                  , a{' '}
+                  <Link href="/best-man-speech-for-best-friend" className="text-primary hover:underline">
+                    best friend
+                  </Link>{' '}
+                  or a{' '}
+                  <Link href="/best-man-speech-for-cousin" className="text-primary hover:underline">
+                    cousin
+                  </Link>
+                  ? Each has its own guide and worked example.
+                </li>
+                <li>
+                  Just want the rules? Our{' '}
+                  <Link href="/tips" className="text-primary hover:underline">
+                    best man speech tips
+                  </Link>{' '}
+                  are the do&apos;s, don&apos;ts and timings on one page.
+                </li>
+              </ul>
+            </div>
+          </section>
+
           {/* CTA Section */}
           <section className="text-center">
             <Card className="bg-primary text-primary-foreground border-primary stage-ring">
               <CardContent className="pt-8 pb-8">
                 <Trophy className="w-12 h-12 mx-auto mb-4" />
-                <h2 className="font-display text-3xl font-medium mb-4">Ready to Give an Unforgettable Toast?</h2>
+                <h2 className="font-display text-3xl font-medium mb-4">The Wedding Speech Is the Hard One</h2>
                 <p className="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
-                  Let our AI do the heavy lifting. Get a personalized, funny, and perfectly crafted bachelor party speech in minutes.
+                  You have ninety seconds to fill this weekend and five minutes to fill on the day.
+                  Answer a few questions about the groom and get a personalized best man speech draft
+                  in minutes. Free, no signup.
                 </p>
                 <Link href="/creator#start">
                   <Button size="lg" variant="secondary" className="bg-background text-primary hover:bg-background/90 rounded-full">
